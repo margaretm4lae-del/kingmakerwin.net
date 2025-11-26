@@ -1,0 +1,19 @@
+{
+    "name": "Kingmaker Casino Online: Gioca e Scopri la Magia del Gioco",
+    "short_name": "PowerPlay",
+    "start_url": ".",
+    "display": "standalone",
+    "description": "Kingmaker Casino Online offre una vasta gamma di giochi legali in Italia. Scopri la magia del Kingmaker Casino e inizia a giocare oggi stesso",
+    "icons": [
+        {
+            "src": "images/fav.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "images/fav.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
